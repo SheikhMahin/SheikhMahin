@@ -1,7 +1,7 @@
 <!-- Aurora / Ocean GitHub Profile README for SheikhMahin -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,35:06B6D4,70:14B8A6,100:8B5CF6&height=220&section=header&text=Sheikh%20Mahin%20Rahman&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20%26%20.NET%20Developer%20%7C%20BSc%20in%20CSE%20%40%20AIUB&descAlignY=62&descSize=19" width="100%" alt="Sheikh Mahin Rahman Aurora Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,35:06B6D4,70:14B8A6,100:8B5CF6&height=220&section=header&text=Sheikh%20Mahin%20Rahman&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20%E2%80%A2%20.NET%20Developer%20%7C%20BSc%20in%20CSE%20%40%20AIUB&descAlignY=62&descSize=19" width="100%" alt="Sheikh Mahin Rahman Aurora Header" />
 </div>
 
 <div align="center">
@@ -75,8 +75,8 @@ const mahin = {
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=SheikhMahin&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6&text_color=e2e8f0&border_color=7c3aed&hide_border=false" alt="SheikhMahin GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SheikhMahin&layout=compact&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6&text_color=e2e8f0&border_color=7c3aed&hide_border=false" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=SheikhMahin&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6&text_color=e2e8f0&border_color=7c3aed&hide_border=false" alt="SheikhMahin GitHub Stats" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SheikhMahin&layout=compact&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6&text_color=e2e8f0&border_color=7c3aed&hide_border=false" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -84,7 +84,7 @@ const mahin = {
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SheikhMahin&bg_color=0d1117&color=38bdf8&line=14b8a6&point=8b5cf6&area=true&hide_border=false&border_color=7c3aed" width="95%" alt="GitHub Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SheikhMahin&theme=tokyonight" width="95%" alt="GitHub Activity & Profile Summary" />
 </div>
 
 ---
