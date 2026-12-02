@@ -1,105 +1,169 @@
-<!-- Aurora / Ocean GitHub Profile README for SheikhMahin -->
+<!-- Mahin Rahman (SheikhMahin) — Software Engineering & AI Engineering Profile -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,35:06B6D4,70:14B8A6,100:8B5CF6&height=220&section=header&text=Sheikh%20Mahin%20Rahman&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20%E2%80%A2%20.NET%20Developer%20%7C%20BSc%20in%20CSE%20%40%20AIUB&descAlignY=62&descSize=19" width="100%" alt="Sheikh Mahin Rahman Aurora Header" />
-</div>
-
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&lines=Flutter+%26+.NET+Developer+from+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9;BSc+in+CSE+%40+AIUB+%7C+Building+Innovative+Apps;Dart+%E2%80%A2+C%23+%E2%80%A2+TypeScript+%E2%80%A2+C%2B%2B+%E2%80%A2+Java;Sharing+Tech+%26+Inspiring+Minds+%E2%9C%A8" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F1E,50:0F172A,85:0369A1,100:06B6D4&height=210&section=header&text=Mahin%20Rahman&fontSize=54&fontColor=F8FAFC&animation=fadeIn&fontAlignY=37&desc=Engineering%20Software.%20Building%20with%20AI.%20Shipping%20Real%20Products.&descAlignY=60&descSize=17" width="100%" alt="Mahin Rahman — Software Engineer & Founder, Theta" />
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Dhaka%2C%20Bangladesh-0B1120?style=for-the-badge&logo=googlemaps&logoColor=14B8A6" alt="Location: Dhaka, Bangladesh" />
-  <img src="https://img.shields.io/badge/AIUB%20CSE-06B6D4?style=for-the-badge&logo=academia&logoColor=ffffff" alt="AIUB CSE" />
-  <img src="https://komarev.com/ghpvc/?username=SheikhMahin&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+  <strong>Software Engineer &nbsp;•&nbsp; AI &amp; Full-Stack Developer &nbsp;•&nbsp; Founder, Theta</strong>
+</p>
+
+<p align="center">
+  <a href="https://getitbd.com"><img src="https://img.shields.io/badge/Theta%20%E2%80%A2%20GETIT-getitbd.com-0369A1?style=flat-square&labelColor=0A0F1E" alt="GETIT" /></a>
+  <a href="https://auravianlife.com"><img src="https://img.shields.io/badge/AuravianLife-auravianlife.com-06B6D4?style=flat-square&labelColor=0A0F1E" alt="AuravianLife" /></a>
+  <img src="https://img.shields.io/badge/AIUB%20CSE-AI%20%26%20ML%20%E2%80%A2%20SE%20Minor-1E293B?style=flat-square&labelColor=0A0F1E" alt="AIUB CSE" />
+  <img src="https://img.shields.io/badge/Dhaka%2C%20Bangladesh-0F172A?style=flat-square&labelColor=0A0F1E" alt="Dhaka, Bangladesh" />
 </p>
 
 ---
 
-## 🌊 About Me
+### Biography
 
-```ts
-const mahin = {
-  role: "Flutter & .NET Developer",
-  education: "BSc in CSE @ American International University-Bangladesh (AIUB)",
-  location: "Dhaka, Bangladesh 🇧🇩",
-  focus: ["Cross-Platform Mobile Apps", "Web Platforms", "Clean Software Engineering"],
-  mission: "Building innovative apps, sharing tech & inspiring minds ✨"
-};
-```
+I am **Sheikh Mahin Rahman** (professionally known as **Mahin Rahman**), a Computer Science & Engineering undergraduate at **American International University-Bangladesh (AIUB)** majoring in **Artificial Intelligence & Machine Learning** with a minor in **Software Engineering**.
 
-- 🎓 Pursuing **BSc in Computer Science & Engineering (CSE)** at **AIUB**
-- 📱 Crafting smooth, modern apps with **Flutter & Dart** and scalable software with **.NET**
-- 🌐 Exploring full-stack web experiences with **TypeScript, HTML, CSS & JavaScript**
-- 💡 Always learning, shipping projects, and **sharing tech to inspire others**
+I am the founder of **Theta**, an AI-first software development studio and AI agent research startup in Bangladesh focused on building practical daily-life utility applications, commercial web platforms, and locally developed AI models and autonomous agents.
 
 ---
 
-## 🎨 Tech Stack & Tools
+### Engineering Philosophy
 
-<div align="center">
+> *Technology should turn ideas into practical solutions. AI should make software development more capable, accessible, and efficient.*
 
-### 💻 Languages
-![Dart](https://img.shields.io/badge/Dart-0284C7?style=for-the-badge&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-7C3AED?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0EA5E9?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-06B6D4?style=for-the-badge&logo=javascript&logoColor=0B1120)
-![HTML5](https://img.shields.io/badge/HTML5-14B8A6?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-0D9488?style=for-the-badge&logo=css3&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-6366F1?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-8B5CF6?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### 🚀 Frameworks & Tools
-![Flutter](https://img.shields.io/badge/Flutter-06B6D4?style=for-the-badge&logo=flutter&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white)
-![Git](https://img.shields.io/badge/Git-14B8A6?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8)
-
-</div>
+I approach software engineering from first principles—relational data modeling, clean architecture, maintainable codebases, and user-centered product execution—and treat AI as an **engineering multiplier** across the entire software development lifecycle: system architecture, rapid prototyping, implementation, automated browser testing, debugging, and technical documentation.
 
 ---
 
-## ✨ Featured Projects
+### Core Domains
 
-| Project | Description | Tech | Link |
+| Domain | Scope |
+| :--- | :--- |
+| **Software Engineering & Delivery** | Object-oriented design, modular architecture, Agile/Scrum workflows, Git branching, and technical documentation |
+| **AI & Agentic Systems** | Multi-model LLM pipelines, autonomous coding agents, ADK/MCP workflow automation, and local LLM execution |
+| **Full-Stack Web & Databases** | Next.js, React, TypeScript, PHP (PDO), Node.js, Prisma ORM, MySQL/PostgreSQL, REST APIs, and production hosting |
+| **Cross-Platform Mobile** | Flutter & Dart application architecture, responsive UI engineering, and utility product development |
+| **3D Web, Game & Media Pipelines** | Three.js / WebGL, Unity 6.3 LTS, Blender asset pipelines, C++ / OpenGL fundamentals, and audio/media tooling |
+
+---
+
+### Structured Technology Stack
+
+To keep technical signals honest and verifiable, technologies demonstrated directly in public repositories are separated from studio, academic, and active exploration stacks.
+
+#### Verified in Public Repositories
+
+| Layer | Technologies | Repository Evidence |
+| :--- | :--- | :--- |
+| **Languages** | `TypeScript`, `JavaScript`, `Dart`, `HTML5`, `CSS3`, `Java` | `getitbd`, `Job-Portal`, `SmartBank_Bangladesh`, `Contacts`, `githello` |
+| **Frontend & Mobile** | `Next.js 16`, `React 19`, `Tailwind CSS 4`, `Flutter` | `getitbd`, `Student-profile-card-Flutter-app`, `Flutter_App_in_15_-Days` |
+| **Backend & Data** | `Prisma ORM`, `MySQL`, `SQLite`, `sharp` (perceptual `dHash` + RGB histogram), `jose` | `getitbd` (`src/`, `prisma/`, `scripts/`) |
+| **Tooling** | `Git`, `GitHub`, `ESLint`, `Flutter Lints`, `Google Fonts` | Across public repositories |
+
+#### Studio, Coursework & Active Exploration
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages & Runtime** | `PHP (PDO)`, `Python`, `C++` (including OpenGL fundamentals), `C#`, `SQL`, `Node.js`, `.NET` |
+| **Databases & Cloud** | `PostgreSQL`, `Firebase` & `Google Cloud` (Auth/Database), `WordPress` & `WooCommerce` |
+| **3D, Graphics & Media** | `Three.js` / `WebGL`, `Unity 6.3 LTS`, `Blender`, `Tripo AI`, `Audacity`, `FL Studio`, `Google Flow (Veo 3.1)` |
+| **Prototyping & Infra** | `Figma`, `Google Stitch`, `FlutterFlow`, `Playwright`, `Docker Desktop`, `Hostinger`, `Netlify`, `XAMPP`, `VS Code` |
+
+---
+
+### AI & Agentic Engineering Workflow
+
+I operate multi-model, agentic development environments to accelerate architecture, implementation, verification, and automation:
+
+- **Agentic Workspaces & Coding Agents:** **Google Antigravity** (primary agentic workspace), **OpenCode** (via OpenRouter APIs), **Cursor**, **Cline**, **Roo Code**, **Hermes Agent**, and **Codebuff**
+- **Multi-Model Pipeline (Cloud & Local):** **Gemini** (including Gemini 4 Argon / 3.1 Pro), **Gemma 4**, **Claude** (Sonnet / Haiku), **GLM** (5.2 / 5.3 Flash), **Qwen 3.8 Max**, **DeepSeek V4.1 Flash**, and **Fable 5.2**
+- **Frameworks, Automation & Local Runtime:** **ADK Python** (Agent Development Kit), **Gemini API CLI**, **n8n-mcp** workflow automation, **Ollama**, and **Termux**
+
+---
+
+### Featured Products & Engineering Projects
+
+| Project | Role / Context | Technical Summary | Status |
 | :--- | :--- | :--- | :---: |
-| 🛍️ **getitbd** | Bangladesh B2B & B2C Product Sourcing & E-commerce Platform | `TypeScript` | [View Repo](https://github.com/SheikhMahin/getitbd) |
-| 💼 **Job-Portal** | Job Recruitment Portal — AIUB Web Technologies Group Project (⭐ 1) | `HTML` `CSS` `JS` | [View Repo](https://github.com/SheikhMahin/Job-Portal) |
-| 🏦 **SmartBank_Bangladesh** | SmartBank Bangladesh application built with Dart | `Dart` | [View Repo](https://github.com/SheikhMahin/SmartBank_Bangladesh) |
-| 📱 **Flutter_App_in_15_-Days** | Learn Flutter in 15 Days | `Flutter` `C++` | [View Repo](https://github.com/SheikhMahin/Flutter_App_in_15_-Days) |
+| **Theta** | Studio Umbrella — Founder | AI-first software studio and AI agent research startup in Bangladesh building daily-life utilities, commercial platforms, and localized AI systems. | `Active` |
+| **[GETIT](https://getitbd.com)** · [Repo](https://github.com/SheikhMahin/getitbd) | Flagship Product (Theta) | China-to-Bangladesh B2B & B2C sourcing and e-commerce platform (1688/Pinduoduo). Public repo built with **Next.js 16, React 19, TypeScript, Prisma, MySQL, Tailwind CSS**, and self-hosted **`sharp` visual image search** (`dHash` + 64-bin RGB color histogram—image search, not generation), alongside custom PHP/MySQL/Hostinger deployment workflows. | `Production` |
+| **[AuravianLife](https://auravianlife.com)** | E-Commerce & Brand | Online sneaker, footwear, and streetwear storefront in Bangladesh covering digital commerce architecture and catalog operations (alongside **Revo. BD**). | `Production` |
+| **Bachelor Edge** *(Private)* | Mobile Utility Product | Cross-platform **Flutter & Dart** application for Bangladeshi shared flats ("mess"): meal tracking, grocery ("bazaar") expense splitting, utility tracking, and savings goals. | `Active (Private)` |
+| **[Job Recruitment Portal](https://github.com/SheikhMahin/Job-Portal)** | AIUB `CSC 3215` Team Project | Multi-role web portal (**HTML5, CSS3, Vanilla JS**) structured across Employer, Recruiter, Job Seeker, and Administrator modules; owned the `Administrator/` moderation and governance module. | `Academic` |
 
 ---
 
-## 📊 GitHub Analytics
+### Additional Projects, Experiments & Foundations
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=SheikhMahin&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6&text_color=e2e8f0&border_color=7c3aed&hide_border=false" alt="SheikhMahin GitHub Stats" />
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SheikhMahin&layout=compact&bg_color=0d1117&title_color=38bdf8&icon_color=14b8a6&text_color=e2e8f0&border_color=7c3aed&hide_border=false" alt="Top Languages" />
-</div>
+<details>
+<summary><strong>Mobile & Dart Applications</strong> — OOP domain modeling and Flutter UI engineering</summary>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SheikhMahin&background=0d1117&border=7c3aed&stroke=14b8a6&ring=38bdf8&fire=06b6d4&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=14b8a6&dates=94a3b8" alt="GitHub Streak" />
-</div>
+- **[SmartBank_Bangladesh](https://github.com/SheikhMahin/SmartBank_Bangladesh)** — Dart OOP banking engine modeling `Account`, `SavingsAccount` (5% interest, 500 Tk minimum balance rule), `FixedDepositAccount` (10% interest, 365-day maturity), and `Bank` inter-account transfers.
+- **[Student-profile-card-Flutter-app](https://github.com/SheikhMahin/Student-profile-card-Flutter-app)** — Responsive Flutter card interface using `flutter_screenutil`, `shimmer` loading states, custom dialogs, and feedback snackbars.
+- **[Contacts](https://github.com/SheikhMahin/Contacts)** — Flutter Material contact-list UI screen (`StatefulWidget`, `TextEditingController`, `ListView.builder`).
+- **[Personal-Profile-Card](https://github.com/SheikhMahin/Personal-Profile-Card)** — Stateful Flutter profile widget with follow-state management and modular model/screen separation.
+- **[flutter_counter_app](https://github.com/SheikhMahin/flutter_counter_app)** — Multi-screen Flutter navigation (`Navigator.push`, `TabBar` / `TabBarView`).
+- **[Flutter_App_in_15_-Days](https://github.com/SheikhMahin/Flutter_App_in_15_-Days)** — Catalog app prototype with named routing (`MyRoutes`), custom light/dark theming, `google_fonts`, and asset integration.
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SheikhMahin&theme=tokyonight" width="95%" alt="GitHub Activity & Profile Summary" />
-</div>
+</details>
+
+<details>
+<summary><strong>3D, Game Development & Experimental AI Concepts</strong> — Active R&D and prototypes</summary>
+
+- **3D Open-World Game / M. Ali Games & Blender Pipeline** *(Active / WIP)* — Exploring open-world action-adventure mechanics (including a 4-character mountain cipher puzzle concept) using **Three.js / WebGL**, **Unity 6.3 LTS**, **Blender**, and **Tripo AI** asset prototyping.
+- **aMusix** *(Experimental AI Concept)* — Conceptual AI-assisted music production environment (voice-to-instrument humming/beatboxing translation, piano roll editing, AI + manual mixing/mastering) informed by **Audacity** and **FL Studio** workflows.
+
+</details>
+
+<details>
+<summary><strong>Software Engineering & Coursework Foundations</strong> — Java, Agile/Scrum, and lab systems</summary>
+
+- **[githello — 15from3 Card Game](https://github.com/SheikhMahin/githello)** — Multi-player Java console card game (`1–6` players, `ComputerPlayer` AI opponent, round scoring, and `high_scores.txt` persistence).
+- **Agile & Scrum Engineering** — University Software Engineering coursework applying product backlogs, sprint planning, role coordination, and structured SDLC documentation.
+- **Coursework & Lab Archives:** [Lab_Task_01](https://github.com/SheikhMahin/Lab_Task_01) · [Lab](https://github.com/SheikhMahin/Lab)
+
+</details>
 
 ---
 
-## 🤝 Connect With Me
+### GitHub Analytics & Contribution Activity
 
 <div align="center">
-  <a href="mailto:mahinrahman268@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mahinrahman268%40gmail.com-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sheikh Mahin Rahman" />
-  </a>
-  <a href="https://github.com/SheikhMahin">
-    <img src="https://img.shields.io/badge/GitHub-SheikhMahin-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub SheikhMahin" />
-  </a>
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=SheikhMahin&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=06b6d4&text_color=e2e8f0&border_color=1e293b&hide_border=false" alt="GitHub Statistics Card" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SheikhMahin&layout=compact&bg_color=0d1117&title_color=38bdf8&icon_color=06b6d4&text_color=e2e8f0&border_color=1e293b&hide_border=false" alt="Top Languages Card" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,35:14B8A6,70:06B6D4,100:0B1120&height=130&section=footer" width="100%" alt="Aurora Footer Wave" />
+  <img src="https://streak-stats.demolab.com?user=SheikhMahin&background=0d1117&border=1e293b&stroke=06b6d4&ring=38bdf8&fire=38bdf8&currStreakNum=f8fafc&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b" alt="GitHub Contribution Streak Card" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SheikhMahin&theme=tokyonight" width="95%" alt="Contribution Activity Summary Card" />
+</div>
+
+<p align="center">
+  <sub><em>Analytics cards above are rendered via third-party community services and reflect public GitHub activity at fetch time.</em></sub>
+</p>
+
+---
+
+### Current Focus & Exploration
+
+- **Agentic Engineering & Tooling:** Designing multi-model coding pipelines, ADK Python agents, and MCP-connected workflow automations under **Theta**.
+- **Production Commerce & Utilities:** Scaling **GETIT** (`getitbd.com`) and advancing **Bachelor Edge** for everyday student & SME workflows in Bangladesh.
+- **Interactive 3D & Graphics:** Building real-time 3D web experiences and asset pipelines across **Three.js / WebGL**, **Unity 6.3 LTS**, and **Blender**.
+
+---
+
+### Contact & Verified Links
+
+| Channel | Link / Status |
+| :--- | :--- |
+| **GitHub** | [github.com/SheikhMahin](https://github.com/SheikhMahin) |
+| **GETIT (Theta)** | [getitbd.com](https://getitbd.com) |
+| **AuravianLife** | [auravianlife.com](https://auravianlife.com) |
+| **LinkedIn** | `PLACEHOLDER — Add your verified LinkedIn profile URL` |
+| **Email** | `PLACEHOLDER — Add your preferred public contact email` |
+| **Portfolio / Theta Web** | `PLACEHOLDER — Add your personal portfolio or Theta URL` |
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,45:0369A1,85:0F172A,100:0A0F1E&height=110&section=footer" width="100%" alt="Footer Wave" />
 </div>
